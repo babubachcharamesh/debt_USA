@@ -1,0 +1,13 @@
+[project]
+name = "us-debt-latest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.3.3",
+    "requests>=2.32.5",
+    "streamlit>=1.31.0",
+    "plotly>=5.18.0",
+    "openpyxl>=3.1.2",
+]
